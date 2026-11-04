@@ -1,6 +1,6 @@
 import { z } from "zod";
 
-export const createTicketSchema = z.object({
+// Keep request validation close to the route layer.\nexport const createTicketSchema = z.object({
   subject: z.string().trim().min(3).max(200),
   description: z.string().trim().min(5).max(10000),
   customerEmail: z.string().email()
