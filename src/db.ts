@@ -4,7 +4,7 @@ export const pool = new Pool({
   connectionString: process.env.DATABASE_URL
 });
 
-export async function initialiseDatabase(): Promise<void> {
+// Create the table and search index when the API starts.\nexport async function initialiseDatabase(): Promise<void> {
   await pool.query(`
     CREATE TABLE IF NOT EXISTS tickets (
       id SERIAL PRIMARY KEY,
