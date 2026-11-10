@@ -11,7 +11,7 @@ docker compose up -d db
 npm run dev
 ```
 
-Set `OPENAI_API_KEY` in `.env` to enable `/tickets/:id/triage`. The API works without the key; only the triage endpoint needs it.
+Set `OPENAI_API_KEY` in `.env` to enable `/tickets/:id/triage`. The API works without the key; only the triage endpoint needs it. Model output is treated as a suggestion and should be reviewed by a support agent before it is sent to a customer.
 
 ## Routes
 
